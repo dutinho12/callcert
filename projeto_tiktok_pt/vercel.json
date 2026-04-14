@@ -1,0 +1,10 @@
+{
+  "functions": {
+    "api/waymb.js": { "memory": 128, "maxDuration": 10 },
+    "api/webhook.js": { "memory": 128, "maxDuration": 10 }
+  },
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/$1" },
+    { "source": "/mbway-webhook", "destination": "/api/webhook" }
+  ]
+}
